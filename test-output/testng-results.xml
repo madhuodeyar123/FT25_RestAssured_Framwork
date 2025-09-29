@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="13" passed="13" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-26T20:06:08 IST" name="FT25RestAssured API Testing" finished-at="2025-09-26T20:06:39 IST" duration-ms="31575">
+    <groups>
+    </groups>
+    <test started-at="2025-09-26T20:06:08 IST" name="API Test" finished-at="2025-09-26T20:06:39 IST" duration-ms="31575">
+      <class name="testcases.ProductDataDrivenTesting">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.ProductDataDrivenTesting@74e28667]" started-at="2025-09-26T20:06:08 IST" name="setUp" finished-at="2025-09-26T20:06:09 IST" duration-ms="807" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addNewProduct(java.util.Map)[pri:0, instance:testcases.ProductDataDrivenTesting@74e28667]" started-at="2025-09-26T20:06:09 IST" name="addNewProduct" data-provider="jsonDataProvider" finished-at="2025-09-26T20:06:14 IST" duration-ms="5044" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{title=Product 1, price=100.25, description=This is product 1..., image=https://product1.in, category=electronics}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addNewProduct -->
+        <test-method signature="addNewProduct(java.util.Map)[pri:0, instance:testcases.ProductDataDrivenTesting@74e28667]" started-at="2025-09-26T20:06:14 IST" name="addNewProduct" data-provider="jsonDataProvider" finished-at="2025-09-26T20:06:18 IST" duration-ms="3594" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{title=Product 2, price=15.25, description=This is product 2..., image=https://product2.in, category=books}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addNewProduct -->
+        <test-method signature="addNewProduct(java.util.Map)[pri:0, instance:testcases.ProductDataDrivenTesting@74e28667]" started-at="2025-09-26T20:06:18 IST" name="addNewProduct" data-provider="jsonDataProvider" finished-at="2025-09-26T20:06:20 IST" duration-ms="1479" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{title=Product 3, price=40.25, description=This is product 3..., image=https://product3.in, category=furniture}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addNewProduct -->
+        <test-method signature="addNewProduct(java.util.Map)[pri:0, instance:testcases.ProductDataDrivenTesting@74e28667]" started-at="2025-09-26T20:06:20 IST" name="addNewProduct" data-provider="jsonDataProvider" finished-at="2025-09-26T20:06:21 IST" duration-ms="1031" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{title=Product 4, price=20.25, description=This is product 4..., image=https://product4.in, category=electronics}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addNewProduct -->
+      </class> <!-- testcases.ProductDataDrivenTesting -->
+      <class name="testcases.ProductTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.ProductTest@6bbe85a8]" started-at="2025-09-26T20:06:21 IST" name="setUp" finished-at="2025-09-26T20:06:21 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="createNewProduct()[pri:0, instance:testcases.ProductTest@6bbe85a8]" started-at="2025-09-26T20:06:21 IST" name="createNewProduct" finished-at="2025-09-26T20:06:23 IST" duration-ms="2430" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createNewProduct -->
+        <test-method signature="deleteProduct()[pri:0, instance:testcases.ProductTest@6bbe85a8]" started-at="2025-09-26T20:06:23 IST" name="deleteProduct" finished-at="2025-09-26T20:06:24 IST" duration-ms="857" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteProduct -->
+        <test-method signature="getAllCategories()[pri:0, instance:testcases.ProductTest@6bbe85a8]" started-at="2025-09-26T20:06:24 IST" name="getAllCategories" finished-at="2025-09-26T20:06:25 IST" duration-ms="1558" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAllCategories -->
+        <test-method signature="getAllProducts()[pri:0, instance:testcases.ProductTest@6bbe85a8]" started-at="2025-09-26T20:06:25 IST" name="getAllProducts" finished-at="2025-09-26T20:06:27 IST" duration-ms="1405" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAllProducts -->
+        <test-method signature="getProductById()[pri:0, instance:testcases.ProductTest@6bbe85a8]" started-at="2025-09-26T20:06:27 IST" name="getProductById" finished-at="2025-09-26T20:06:27 IST" duration-ms="388" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getProductById -->
+        <test-method signature="getProductWithSpecificCategory()[pri:0, instance:testcases.ProductTest@6bbe85a8]" started-at="2025-09-26T20:06:27 IST" name="getProductWithSpecificCategory" finished-at="2025-09-26T20:06:28 IST" duration-ms="952" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getProductWithSpecificCategory -->
+        <test-method signature="getproductByLimit()[pri:0, instance:testcases.ProductTest@6bbe85a8]" started-at="2025-09-26T20:06:28 IST" name="getproductByLimit" finished-at="2025-09-26T20:06:31 IST" duration-ms="3135" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getproductByLimit -->
+        <test-method signature="getsortedProductsAsc()[pri:0, instance:testcases.ProductTest@6bbe85a8]" started-at="2025-09-26T20:06:31 IST" name="getsortedProductsAsc" finished-at="2025-09-26T20:06:38 IST" duration-ms="6847" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getsortedProductsAsc -->
+        <test-method signature="getsortedProductsDesc()[pri:0, instance:testcases.ProductTest@6bbe85a8]" started-at="2025-09-26T20:06:38 IST" name="getsortedProductsDesc" finished-at="2025-09-26T20:06:39 IST" duration-ms="1085" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getsortedProductsDesc -->
+      </class> <!-- testcases.ProductTest -->
+    </test> <!-- API Test -->
+  </suite> <!-- FT25RestAssured API Testing -->
+</testng-results>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="FT25RestAssured API Testing">
+	
+	<listeners>
+		<listener class-name="Utiles.ExtentReporter"></listener>
+	</listeners>
+  <test thread-count="5" name="API Test">
+    <classes>
+      <class name="testcases.ProductDataDrivenTesting"/>
+      <class name="testcases.BaseClass"/>
+      <class name="testcases.ProductTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
